@@ -1,0 +1,148 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f5e9;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+    border: 2px solid #1b3d78;
+    border-radius: 10px;
+    background-color: #dff5e7;
+}
+
+header {
+    background-color: #173c83;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+header h2 {
+    margin: 5px;
+}
+
+nav {
+    background-color: #1749a0;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    gap: 30px;
+}
+
+.laptop-image {
+    width: 50%;
+    text-align: center;
+}
+
+.screen {
+    width: 300px;
+    height: 180px;
+    background-color: #0879e8;
+    border: 8px solid #333;
+    border-radius: 8px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: #00bfff;
+    border-radius: 50%;
+    margin: 35px auto;
+}
+
+.base {
+    width: 340px;
+    height: 15px;
+    background-color: #aaa;
+    margin: auto;
+    clip-path: polygon(10% 0, 90% 0, 100% 100%, 0 100%);
+}
+
+.details {
+    width: 50%;
+}
+
+.details h2 {
+    color: #253b55;
+}
+
+.details p {
+    color: #555;
+}
+
+.details h3 {
+    color: #253b55;
+}
+
+.details ul {
+    padding-left: 20px;
+    line-height: 25px;
+}
+
+.bottom {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.price {
+    color: #c62828;
+    margin-right: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.buy {
+    background-color: #0879e8;
+}
+
+.cart {
+    background-color: #e99b36;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+@media (max-width: 700px) {
+    .product {
+        flex-direction: column;
+    }
+
+    .laptop-image,
+    .details {
+        width: 100%;
+    }
+
+    .screen {
+        width: 230px;
+        height: 150px;
+    }
+
+    .base {
+        width: 270px;
+    }
+}
